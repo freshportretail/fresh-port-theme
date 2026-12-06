@@ -1,0 +1,5 @@
+{
+  "name": "fresh-port-theme",
+  "owner": { "name": "Fresh Port" },
+  "plugins": [{ "name": "fresh-port-theme", "source": "./" }]
+}
