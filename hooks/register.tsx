@@ -95,6 +95,6 @@ export const register: Register = on => {
 
     const { Svg } = $.ui.resolve(e)
 
-    return <Svg source={SCENE} alt="A ship bobbing on a calm navy harbour under ice and teal light" />
+    return <Svg source={SCENE} alt="A ship on a calm navy harbour under ice and teal light" />
   })
 }

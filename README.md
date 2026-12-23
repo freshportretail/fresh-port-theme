@@ -3,7 +3,7 @@
 A calm harbour look for the Claude desktop and mobile apps, in the Fresh Port colours.
 
 - **Colours:** logo navy `#112331`, ice blue `#8fc3ec`, teal `#5ccbbf`, pearl text. Dark mode only.
-- **Background:** soft ice and teal light drifting slowly, a faint light passing over the glass, slow water lines along the bottom, and the Fresh Port ship bobbing in the lower-right corner. It stands still for anyone who has turned on reduced motion.
+- **Background:** soft ice and teal light, water lines along the bottom, and the Fresh Port ship in the lower-right corner. The scene stands still on purpose: on Windows, glass over a moving background [leaks graphics memory](https://github.com/anthropics/claude-code/issues/118164) until the PC freezes.
 - **Glass:** the app's panels are frosted over the scene; your messages are teal-tinted glass cards and replies are navy glass with rounded corners.
 
 The terminal and code editors draw no themes, so there the mod does nothing.

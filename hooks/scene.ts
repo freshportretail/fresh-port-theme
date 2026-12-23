@@ -1,26 +1,10 @@
 // The harbour scene: the dashboard navy, its ice and teal light, and the Fresh Port ship mark.
+// Keep it still: on Windows, glass over a moving backdrop leaks kernel graphics memory until the PC
+// freezes (https://github.com/anthropics/claude-code/issues/118164).
 export const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
 <style>
-.a{animation:driftA 38s ease-in-out infinite alternate}
-.b{animation:driftB 46s ease-in-out infinite alternate}
-.c{animation:driftC 31s ease-in-out infinite alternate}
-.sweep{animation:sweep 24s ease-in-out infinite}
-.ship{animation:bob 7s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
-.water{animation:wave 9s ease-in-out infinite;transform-box:fill-box}
-.w1{animation:roll 18s ease-in-out infinite alternate}
-.w2{animation:roll 24s ease-in-out infinite alternate-reverse}
-.w3{animation:roll 30s ease-in-out infinite alternate}
-.dot{animation:twinkle 9s ease-in-out infinite}
-.d2{animation-delay:3s}
-.d3{animation-delay:6s}
-@keyframes driftA{to{transform:translate(140px,90px) scale(1.12)}}
-@keyframes driftB{to{transform:translate(-160px,-70px) scale(1.08)}}
-@keyframes driftC{to{transform:translate(90px,-110px) scale(.92)}}
-@keyframes sweep{0%{transform:translateX(-900px);opacity:0}30%{opacity:.55}60%{transform:translateX(1900px);opacity:0}100%{transform:translateX(1900px);opacity:0}}
-@keyframes bob{50%{transform:translateY(-6px) rotate(-.8deg)}}
-@keyframes wave{50%{transform:translateX(-10px)}}
-@keyframes roll{to{transform:translateX(-120px)}}
-@keyframes twinkle{0%,100%{opacity:.15}50%{opacity:.6}}
+.sweep{opacity:0}
+.dot{opacity:.4}
 </style>
 <defs>
 <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1c29"/><stop offset=".55" stop-color="#112331"/><stop offset="1" stop-color="#14304a"/></linearGradient>
